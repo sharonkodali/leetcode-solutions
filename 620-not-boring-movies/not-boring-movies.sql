@@ -1,4 +1,4 @@
 -- Write your PostgreSQL query statement below
-SELECT id, movie,description, rating FROM Cinema
+SELECT * FROM Cinema
 WHERE id % 2 = 1 and description != 'boring'
 ORDER BY rating DESC;
